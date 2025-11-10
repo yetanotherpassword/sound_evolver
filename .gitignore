@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Output directories
+evolved_sounds/
+experiments/
+
+# Model checkpoints
+*.pth
+*.pt
+models/
+
+# Audio files (optionally commit examples)
+*.wav
+*.mp3
+!examples/*.wav
+!examples/*.mp3
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
